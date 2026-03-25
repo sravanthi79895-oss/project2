@@ -1,0 +1,36 @@
+
+
+body {
+    font-family: Arial,  sans-serif;
+    background-color: #f4f4f4;
+
+}
+.container {
+    width: 800;
+    margin: auto;
+    background: white;
+    padding: 20px;
+    
+}
+h1 {
+    text-align: center;
+    
+}
+.contact {
+    display: flex;
+    justify-content: space-between;
+    font-size: 14px;
+}
+
+h2 {
+    border-bottom: 2px solid black;
+    margin-top: 20px;
+}
+
+
+ul {
+    margin-left: 20px;
+}
+p {
+    margin: 5px 0;
+}
